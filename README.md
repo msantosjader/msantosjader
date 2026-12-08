@@ -20,15 +20,6 @@ Crio aplicações completas e automatizo o que ainda é feito à mão: sistemas 
 - Líder de Desenvolvimento no **[Núcleo Open Source](https://github.com/nos-cesar-school)** da CESAR School.
 - Estudando Ciência de Dados e IA na **CESAR School** e DevOps na **Aponti (FAP)**.
 
-## Atividade
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=msantosjader&amp;locale=pt_BR&amp;hide_border=true&amp;background=00000000&amp;ring=5B93FF&amp;fire=5B93FF&amp;currStreakLabel=5B93FF&amp;sideLabels=A9B1BD&amp;sideNums=EEF1F5&amp;currStreakNum=EEF1F5&amp;dates=A9B1BD&amp;stroke=30363D">
-    <img src="https://streak-stats.demolab.com?user=msantosjader&amp;locale=pt_BR&amp;hide_border=true&amp;background=00000000&amp;ring=0A5CFF&amp;fire=0A5CFF&amp;currStreakLabel=0A5CFF&amp;sideLabels=555B66&amp;sideNums=111111&amp;currStreakNum=111111&amp;dates=555B66&amp;stroke=E3E6EA" alt="Total de contribuições no GitHub e sequência de dias com contribuições, incluindo repositórios privados">
-  </picture>
-</p>
-
 ## Projetos
 
 | Projeto | O que é | Stack |
