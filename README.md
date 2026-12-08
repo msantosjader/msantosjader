@@ -1,7 +1,7 @@
 <h1 align="center">Jader Santos</h1>
 
 <p align="center">
-  <b>Engenharia e análise de dados · Desenvolvimento full stack · DevOps</b><br>
+  <b>Engenharia e análise de dados · IA aplicada · Desenvolvimento full stack · DevOps</b><br>
   Recife, PE
 </p>
 
