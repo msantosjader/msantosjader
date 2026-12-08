@@ -11,7 +11,7 @@
   <a href="mailto:msantos.jader@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-Crio aplicações completas e automatizo o que ainda é feito à mão: sistemas web, apps e pipelines de dados, do código à infraestrutura. Antes disso, fui auditor independente por 12 anos, e trouxe de lá o cuidado com dado confiável e processo bem controlado.
+Crio aplicações completas e automatizo o que ainda é feito à mão: sistemas web, apps e pipelines de dados, do código à infraestrutura. Antes disso, fui auditor independente por mais de 10 anos, especializado em controles internos, processos e auditoria de demonstrações financeiras.
 
 ## Agora
 
@@ -19,6 +19,15 @@ Crio aplicações completas e automatizo o que ainda é feito à mão: sistemas 
 - Analista de Operações e Dados na **C2P Soluções Financeiras**: automação, conciliação e integração de dados do mercado financeiro.
 - Líder de Desenvolvimento no **[Núcleo Open Source](https://github.com/nos-cesar-school)** da CESAR School.
 - Estudando Ciência de Dados e IA na **CESAR School** e DevOps na **Aponti (FAP)**.
+
+## Atividade
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=msantosjader&amp;locale=pt_BR&amp;hide_border=true&amp;background=00000000&amp;ring=5B93FF&amp;fire=5B93FF&amp;currStreakLabel=5B93FF&amp;sideLabels=A9B1BD&amp;sideNums=EEF1F5&amp;currStreakNum=EEF1F5&amp;dates=A9B1BD&amp;stroke=30363D">
+    <img src="https://streak-stats.demolab.com?user=msantosjader&amp;locale=pt_BR&amp;hide_border=true&amp;background=00000000&amp;ring=0A5CFF&amp;fire=0A5CFF&amp;currStreakLabel=0A5CFF&amp;sideLabels=555B66&amp;sideNums=111111&amp;currStreakNum=111111&amp;dates=555B66&amp;stroke=E3E6EA" alt="Total de contribuições no GitHub e sequência de dias com contribuições, incluindo repositórios privados">
+  </picture>
+</p>
 
 ## Projetos
 
@@ -34,7 +43,7 @@ Também construí, para clientes, uma plataforma de ativação de marca para um 
 
 ## Infraestrutura
 
-Desenhei e mantenho a nuvem onde rodam meus projetos e os do Linhas e Colunas:
+Desenhei e mantenho a nuvem onde rodam meus projetos:
 
 - **Uma única entrada pública:** balanceador de carga aberto só para HTTP e HTTPS. Os servidores ficam numa rede privada, sem IP público.
 - **Proxy reverso** com HTTPS automático, limite de requisições, bloqueio por país e login com Google nas ferramentas internas.
